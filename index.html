@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS | Lamborghini Aventador</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #080808;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 22px 7%;
+  background: #080808;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  border-bottom: 1px solid #292929;
+}
+
+.logo {
+  font-size: 21px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  color: #e5b72f;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 18px;
+  font-size: 13px;
+}
+
+.hero {
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  padding: 70px 8%;
+  background:
+    linear-gradient(90deg, #080808 5%, #080808bb 50%, #08080822),
+    url("https://images.unsplash.com/photo-1503376780353-7e6692767b70")
+    center/cover;
+}
+
+.hero-content {
+  max-width: 570px;
+}
+
+.tag {
+  color: #e5b72f;
+  letter-spacing: 5px;
+  font-size: 12px;
+}
+
+h1 {
+  font-size: clamp(42px, 8vw, 75px);
+  margin: 20px 0;
+  line-height: 1;
+}
+
+h1 span {
+  color: #e5b72f;
+}
+
+.hero p {
+  color: #ccc;
+  line-height: 1.8;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 28px;
+  padding: 15px 25px;
+  background: #d5a91f;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+
+section {
+  padding: 75px 8%;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title h2 {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.section-title p {
+  color: #aaa;
+}
+
+.about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+  align-items: center;
+}
+
+.about img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.about h2 {
+  font-size: 35px;
+  margin-bottom: 20px;
+}
+
+.about p {
+  color: #bbb;
+  line-height: 1.9;
+}
+
+.specs {
+  background: #111;
+}
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.spec {
+  background: #1b1b1b;
+  padding: 25px 12px;
+  text-align: center;
+  border-bottom: 3px solid #d5a91f;
+  border-radius: 8px;
+}
+
+.spec h3 {
+  color: #e5b72f;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.spec p {
+  color: #aaa;
+  font-size: 13px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.gallery img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.price-card {
+  max-width: 550px;
+  margin: auto;
+  text-align: center;
+  padding: 40px 25px;
+  border: 1px solid #b99425;
+  border-radius: 15px;
+  background: #151515;
+}
+
+.price-card h3 {
+  color: #e5b72f;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.price-card p {
+  color: #bbb;
+  line-height: 1.8;
+}
+
+.contact {
+  background: #111;
+  text-align: center;
+}
+
+.contact p {
+  color: #bbb;
+  line-height: 1.8;
+}
+
+footer {
+  padding: 25px;
+  text-align: center;
+  background: #050505;
+  color: #888;
+  font-size: 12px;
+}
+
+@media(max-width: 700px) {
+  nav {
+    padding: 18px 5%;
+  }
+
+  nav a {
+    margin-left: 9px;
+    font-size: 11px;
+  }
+
+  .about {
+    grid-template-columns: 1fr;
+  }
+
+  .spec-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 50px 7%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+  <div class="logo">NEXUS</div>
+  <div>
+    <a href="#home">HOME</a>
+    <a href="#about">ABOUT</a>
+    <a href="#specs">SPECS</a>
+    <a href="#contact">CONTACT</a>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-content">
+    <div class="tag">THE ART OF PERFORMANCE</div>
+    <h1>LAMBORGHINI <span>AVENTADOR</span></h1>
+    <p>
+      Rasakan perpaduan sempurna antara desain
+      futuristik, teknologi supercar, dan performa
+      luar biasa. Sebuah ikon otomotif yang
+      menghadirkan pengalaman berkendara istimewa.
+    </p>
+    <a href="#about" class="btn">EXPLORE NOW →</a>
+  </div>
+</header>
+
+<section id="about">
+  <div class="about">
+    <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a"
+         alt="Supercar Lamborghini">
+
+    <div>
+      <div class="tag">ICONIC SUPERCAR</div>
+      <h2>BEYOND THE LIMITS</h2>
+      <p>
+        Lamborghini Aventador merupakan salah satu
+        supercar ikonik dengan desain agresif,
+        karakter mesin V12, serta teknologi
+        otomotif berperforma tinggi.
+        Setiap detail dirancang untuk menghadirkan
+        pengalaman yang berbeda.
+      </p>
+      <a href="#specs" class="btn">LIHAT SPESIFIKASI</a>
+    </div>
+  </div>
+</section>
+
+<section class="specs" id="specs">
+  <div class="section-title">
+    <div class="tag">POWER & TECHNOLOGY</div>
+    <h2>SPECIFICATIONS</h2>
+    <p>Gambaran spesifikasi Lamborghini Aventador.</p>
+  </div>
+
+  <div class="spec-grid">
+    <div class="spec">
+      <h3>V12</h3>
+      <p>Engine Type</p>
+    </div>
+
+    <div class="spec">
+      <h3>6.5L</h3>
+      <p>Engine Capacity</p>
+    </div>
+
+    <div class="spec">
+      <h3>700+</h3>
+      <p>Horsepower (tergantung varian)</p>
+    </div>
+
+    <div class="spec">
+      <h3>AWD</h3>
+      <p>All Wheel Drive</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <div class="tag">EXCLUSIVE DESIGN</div>
+    <h2>CAR GALLERY</h2>
+    <p>Jelajahi keindahan desain supercar.</p>
+  </div>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70"
+         alt="Mobil sport">
+    <img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a"
+         alt="Supercar">
+    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7"
+         alt="Desain mobil">
+    <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d"
+         alt="Mobil mewah">
+  </div>
+</section>
+
+<section>
+  <div class="section-title">
+    <div class="tag">EXCLUSIVE OFFER</div>
+    <h2>OWN THE LEGEND</h2>
+  </div>
+
+  <div class="price-card">
+    <h3>PRICE ON REQUEST</h3>
+    <p>
+      Harga Lamborghini Aventador bergantung
+      pada varian, tahun produksi, kondisi,
+      pajak, dan ketersediaan unit.
+    </p>
+    <a href="#contact" class="btn">REQUEST INFORMATION</a>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="tag">GET IN TOUCH</div>
+  <h2 style="margin:15px 0">INTERESTED IN THIS CAR?</h2>
+  <p>
+    Hubungi tim showroom untuk informasi
+    unit, konsultasi, dan penawaran.
+  </p>
+
+  <button class="btn" onclick="contactUs()">
+    CONTACT SHOWROOM
+  </button>
+</section>
+
+<footer>
+  © 2026 NEXUS LAMBORGHINI SHOWROOM.
+  <br><br>
+  Website konsep promosi independen.
+  Bukan situs resmi Automobili Lamborghini.
+</footer>
+
+<script>
+function contactUs() {
+  alert(
+    "Terima kasih atas ketertarikan Anda! " +
+    "Silakan hubungi pengelola showroom untuk " +
+    "informasi lebih lanjut."
+  );
+}
+</script>
+
+</body>
+</html>
